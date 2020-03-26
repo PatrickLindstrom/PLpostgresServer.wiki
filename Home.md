@@ -88,7 +88,7 @@ psql -c "alter use postgres with password 'Q2werty'"
 
 ## Webmin-palvelun asennus
 
-[Täältä löydät Webmin -palvelun](www.webmin.com)
+[Täältä löydät Webmin -palvelun](https://www.webmin.com)
 
 Lisää /etc/apt/-hakemiston `sources.list` -tiedostoon:
 
